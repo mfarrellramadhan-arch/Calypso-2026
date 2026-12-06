@@ -1,2 +1,18 @@
 # Calypso-2026
-Berisi list member gugus Calypso
+
+## OUR KASUH
+== Kak Faiq dan Kak Amel == 
+
+## List member gugus Calypso :
+- Richard
+- Rayya
+- Rifqy
+- Yosia
+- Firman
+- Aza
+- Dzaki
+- Farrell
+- Rafif
+- Yanti
+- Lilis
+- Aurel
