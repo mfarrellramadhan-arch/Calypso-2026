@@ -1,7 +1,7 @@
 # Calypso-2026
 
 ## OUR KASUH
-== Kak Faiq dan Kak Amel == 
+Kak Faiq dan Kak Amel
 
 ## List member gugus Calypso :
 - Richard
