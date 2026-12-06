@@ -13,6 +13,8 @@ Kak Faiq dan Kak Amel
 - Dzaki
 - Farrell
 - Rafif
+- Arkan
+- Alshad
 - Yanti
 - Lilis
 - Aurel
