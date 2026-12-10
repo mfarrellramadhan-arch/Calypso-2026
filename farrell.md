@@ -4,4 +4,4 @@
 - NIM : 123260023
 - Kelas : IF - A
 - Nama kelompok : Calypso
-- Hobi : Nganggur
+- Hobi : Nganggurr
