@@ -1,6 +1,7 @@
-#PROFIL ANGGOTA
-- Nama : Naufal Fadillah Arkana
+# PROFIL ANGGOTA
+
+- Nama : Naufal Fadillah Arkana (Arkan)
 - NIM : 123260010
-- Kelas : IF-A
-- Nama Kelompok : Calypso
-- Hobi : Main Game & Dengerin Musik
+- Kelas : IF - A
+- Nama kelompok : Calypso
+- Hobi : Dengerin Musik
